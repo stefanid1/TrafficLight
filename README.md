@@ -6,7 +6,9 @@ Here is the logic behind it:
 - The red light lets the cars know they have to stop, and a blue light turns on, which lets people know that they can pass
 - The flash state tells the poeople that the crossing time is almost over, while the cars still have to wait at the red light
 - The green comes back on and the cycle is completed
+
 Hardware :
+
 -traffic_light_fsm: the finite state machine which handles the logic behind it
 
 -rom: read only memory which that stores a local parameter wich serves as the duration that a state is on
